@@ -1,0 +1,4 @@
+[submodule "experimental/network-explorer"]
+	path = experimental/network-explorer
+	url = https://github.com/p-lod/palp-network-explorer.git
+	branch = pages
